@@ -24,7 +24,7 @@ Trip distance was the strongest predictive feature in the analysis.
 
 Use calculated trip distance as a core input in fare-estimation systems, while supplementing it with geographic and temporal information to improve prediction accuracy.
 
-![XGBoost Feature Importance](https://github.com/namvien94/uber-fare-prediction/blob/main/images/xgboost-feature-importance.png?raw=true)
+![XGBoost Feature Importance](images/xgboost-feature-importance.png)
 
 ### 2. Incorporate pickup and drop-off geography
 
@@ -61,7 +61,7 @@ Prioritize features that contribute measurable predictive value rather than auto
 | Selected-Feature LightGBM | 3.752 |
 | **Tuned LightGBM** | **3.717** |
 
-![Correlation Matrix](https://github.com/namvien94/uber-fare-prediction/blob/main/images/correlation-matrix.png?raw=true)
+![Correlation Matrix](images/correlation-matrix.png)
 
 ## How I Built It
 
