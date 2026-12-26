@@ -51,7 +51,7 @@ For this dataset, prioritize boosting-based models over basic linear approaches 
 
 ### 4. Keep the predictive feature set focused
 
-Reducing the feature set improved LightGBM RMSE from approximately **3.766 to 3.752**, before hyperparameter tuning reduced it further to approximately **3.717**.
+Reducing the feature set improved LightGBM RMSE from approximately **3.766 to 3.752**, before hyperparameter tuning reduced it further to approximately **3.717**. This is about **27.2% lower RMSE** than the linear regression benchmark of 5.1082 on the reported evaluation.
 
 Prioritize features that contribute measurable predictive value rather than automatically retaining every available variable. This can simplify the model while maintaining or improving prediction accuracy.
 
@@ -62,6 +62,10 @@ Prioritize features that contribute measurable predictive value rather than auto
 | **Tuned LightGBM** | **3.717** |
 
 ![Correlation Matrix](images/correlation-matrix.png)
+
+## Limitations & Next Validation
+
+Overall RMSE can hide differences in prediction quality across short and long trips, locations, and times of day. Before piloting fare estimates, examine error distributions and bias across these segments and confirm model performance on an untouched holdout or future trips. Verify that all inputs are available before a trip begins (for example, requested destinations and estimated distances rather than realized trip details). Fare prediction accuracy alone does not establish that changing prices would increase revenue.
 
 ## How I Built It
 
